@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "okC7TG2S5lM=",
+  "success": true,
+  "projectFilePath": "G:\\Download\\GeneralUpdate-Samples-main\\UI\\LayUI\\Upgrade\\Upgrade.WPF\\Upgrade.WPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\layui.wpf\\1.0.2.241210\\layui.wpf.1.0.2.241210.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.135\\microsoft.xaml.behaviors.wpf.1.1.135.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.drawing.common\\8.0.3\\system.drawing.common.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
